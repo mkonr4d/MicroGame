@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{6d2daba2-c032-46aa-a38e-a737adb11dfe}">
+		<property name="assetPath">
+			<value>enemy.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>96</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>3.4000625000000002</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{79e10d9e-b056-4275-b2c6-a8456a455055}</destination>
+		</relationship>
+	</object>
+</objects>
